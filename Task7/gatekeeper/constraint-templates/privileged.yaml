@@ -1,0 +1,31 @@
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: privilegedcontainer
+spec:
+  crd:
+    spec:
+      names:
+        kind: PrivilegedContainer
+  targets:
+  - target: admission.k8s.gatekeeper.sh
+    rego: |
+      package privilegedcontainer
+
+      violation[{"msg": msg}] {
+        container := input.review.object.spec.containers[_]
+        container.securityContext.privileged == true
+        msg := sprintf("Container %v must not be privileged", [container.name])
+      }
+
+      violation[{"msg": msg}] {
+        container := input.review.object.spec.initContainers[_]
+        container.securityContext.privileged == true
+        msg := sprintf("Init container %v must not be privileged", [container.name])
+      }
+
+      violation[{"msg": msg}] {
+        container := input.review.object.spec.ephemeralContainers[_]
+        container.securityContext.privileged == true
+        msg := sprintf("Ephemeral container %v must not be privileged", [container.name])
+      }

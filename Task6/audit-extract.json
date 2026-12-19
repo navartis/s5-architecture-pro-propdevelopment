@@ -1,0 +1,54 @@
+[
+  {
+    "auditID": "821a6920-537d-4ee7-9356-a3d43c7ef430",
+    "stageTimestamp": "2026-12-19T17:19:14.193376Z",
+    "user": "minikube-user",
+    "impersonatedUser": "system:serviceaccount:secure-ops:monitoring",
+    "verb": "get",
+    "resource": "secrets",
+    "subresource": null,
+    "namespace": "kube-system",
+    "name": "default-token-local",
+    "responseCode": 403,
+    "category": "secrets-access"
+  },
+  {
+    "auditID": "7685e0ba-5aa1-436c-b73d-b52a32881928",
+    "stageTimestamp": "2026-12-19T17:19:14.283822Z",
+    "user": "minikube-user",
+    "impersonatedUser": null,
+    "verb": "create",
+    "resource": "pods",
+    "subresource": null,
+    "namespace": "secure-ops",
+    "name": "privileged-pod",
+    "responseCode": 201,
+    "category": "privileged-pod"
+  },
+  {
+    "auditID": "52531fc4-676a-4e63-acf2-f5b4b5f4a177",
+    "stageTimestamp": "2026-12-19T17:19:14.407558Z",
+    "user": "minikube-user",
+    "impersonatedUser": null,
+    "verb": "get",
+    "resource": "pods",
+    "subresource": "exec",
+    "namespace": "kube-system",
+    "name": "coredns-559f6c778d-z2hgq",
+    "responseCode": 101,
+    "category": "exec"
+  },
+  {
+    "auditID": "bcd6babb-9fa5-4971-9345-7442bdd05888",
+    "stageTimestamp": "2026-12-19T17:19:14.507790Z",
+    "user": "minikube-user",
+    "impersonatedUser": null,
+    "verb": "create",
+    "resource": "rolebindings",
+    "subresource": null,
+    "namespace": "secure-ops",
+    "name": "escalate-binding",
+    "responseCode": 201,
+    "category": "rolebinding-create"
+  }
+]
