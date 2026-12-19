@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
+export MINIKUBE_HOME="$REPO_ROOT/.minikube"
+if [[ -z "${KUBECONFIG:-}" ]]; then
+  export KUBECONFIG="$REPO_ROOT/.kube/config"
+fi
+exec minikube "$@"
