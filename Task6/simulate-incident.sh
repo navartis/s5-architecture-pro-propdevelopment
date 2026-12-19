@@ -1,5 +1,8 @@
 #!/bin/bash
 
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+source "$ROOT/../scripts/minikube-env.sh"
+
 kubectl create ns secure-ops
 kubectl config set-context --current --namespace=secure-ops
 

@@ -2,14 +2,13 @@
 
 ## Включение аудита в Minikube
 
-Audit policy лежит в `Task6/audit-policy.yaml`. Перед командами Minikube и kubectl из корня репозитория выполните `source scripts/minikube-env.sh`. Для запуска профиля `sprint5`:
+Audit policy лежит в `Task6/audit-policy.yaml`. Для запуска профиля `sprint5` из корня репозитория:
 
 ```bash
-source scripts/minikube-env.sh
-mkdir -p "$MINIKUBE_HOME/files/etc/ssl/certs"
-cp Task6/audit-policy.yaml "$MINIKUBE_HOME/files/etc/ssl/certs/audit-policy.yaml"
-minikube stop -p sprint5
-minikube start -p sprint5 --driver=docker --memory=6144 --cpus=4 --cni=calico \
+mkdir -p .minikube/files/etc/ssl/certs
+cp Task6/audit-policy.yaml .minikube/files/etc/ssl/certs/audit-policy.yaml
+scripts/minikube stop -p sprint5
+scripts/minikube start -p sprint5 --driver=docker --memory=6144 --cpus=4 --cni=calico \
   --extra-config=apiserver.audit-policy-file=/etc/ssl/certs/audit-policy.yaml \
   --extra-config=apiserver.audit-log-path=-
 ```
@@ -17,8 +16,8 @@ minikube start -p sprint5 --driver=docker --memory=6144 --cpus=4 --cni=calico \
 В этом режиме audit-события пишутся в stdout apiserver. Файл `/var/log/audit.log` внутри control plane на хост не отдается, поэтому лог собирается через `kubectl logs`:
 
 ```bash
-APISERVER_POD=$(kubectl -n kube-system get pods -l component=kube-apiserver -o jsonpath='{.items[0].metadata.name}')
-kubectl -n kube-system logs "$APISERVER_POD" > Task6/audit.log
+APISERVER_POD=$(scripts/kubectl -n kube-system get pods -l component=kube-apiserver -o jsonpath='{.items[0].metadata.name}')
+scripts/kubectl -n kube-system logs "$APISERVER_POD" > Task6/audit.log
 ```
 
 `Task6/audit.log` - локальный сгенерированный файл, в репозиторий не коммитится.
@@ -28,7 +27,7 @@ kubectl -n kube-system logs "$APISERVER_POD" > Task6/audit.log
 В Kubernetes 1.37 служебный `default-token` не создается автоматически. Чтобы шаг скрипта с обращением к секрету был реальным, перед прогоном создан тестовый секрет:
 
 ```bash
-kubectl -n kube-system create secret generic default-token-local --from-literal=token=dummy
+scripts/kubectl -n kube-system create secret generic default-token-local --from-literal=token=dummy
 ```
 
 Это не настоящий токен. После анализа секрет удаляется.
@@ -39,7 +38,7 @@ kubectl -n kube-system create secret generic default-token-local --from-literal=
 
 ```bash
 bash Task6/simulate-incident.sh
-kubectl config set-context --current --namespace=default
+scripts/kubectl config set-context --current --namespace=default
 ```
 
 ## Фильтрация
@@ -66,7 +65,7 @@ Audit policy из задания логирует RBAC-объекты тольк
 ## Очистка
 
 ```bash
-kubectl delete namespace secure-ops
-kubectl -n kube-system delete secret default-token-local --ignore-not-found
-kubectl config set-context --current --namespace=default
+scripts/kubectl delete namespace secure-ops
+scripts/kubectl -n kube-system delete secret default-token-local --ignore-not-found
+scripts/kubectl config set-context --current --namespace=default
 ```
