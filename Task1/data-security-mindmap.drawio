@@ -1,0 +1,490 @@
+<mxfile host="Electron" agent="dsh">
+  <diagram id="data-security-mindmap" name="Безопасность данных">
+    <mxGraphModel dx="1156" dy="887" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="2860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="center" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1f5fbf;strokeColor=#1f5fbf;fontColor=#ffffff;fontSize=18;fontStyle=1;" value="&lt;b&gt;Безопасность данных&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="300" x="50" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="class-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#2e7d32;strokeColor=#2e7d32;fontColor=#ffffff;fontSize=16;fontStyle=1;" value="&lt;b&gt;Публичные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="250" x="450" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-center-1" edge="1" parent="1" source="center" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="class-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#eceff1;strokeColor=#90a4ae;fontColor=#263238;fontSize=12;fontStyle=1;" value="&lt;b&gt;Данные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="780" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-data" edge="1" parent="1" source="class-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="data-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-branch-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#eceff1;strokeColor=#90a4ae;fontColor=#263238;fontSize=12;fontStyle=1;" value="&lt;b&gt;Риски&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="1440" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-risks" edge="1" parent="1" source="class-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-branch-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="575" y="70" />
+              <mxPoint x="1515" y="70" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-1-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Витрина объектов" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-type-1" edge="1" parent="1" source="data-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="type-1-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Фотографии и планировки" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-type-2" edge="1" parent="1" source="data-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="type-1-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Цены и доступность" vertex="1">
+          <mxGeometry height="60" width="340" x="810" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-type-3" edge="1" parent="1" source="data-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-1-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="type-1-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Маркетинговые материалы" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-type-4" edge="1" parent="1" source="data-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-1-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-1-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#c8e6c9;strokeColor=#2e7d32;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Утечка: незначительный&lt;/b&gt;&lt;br&gt;Данные уже опубликованы; раскрытие не дает злоумышленнику новой информации." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-risk-1" edge="1" parent="1" source="risk-branch-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-1-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1610" y="425" />
+              <mxPoint x="1610" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-1-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#c8e6c9;strokeColor=#2e7d32;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Потеря: незначительный&lt;/b&gt;&lt;br&gt;Витрину можно восстановить из каталога и резервных копий." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-risk-2" edge="1" parent="1" source="risk-branch-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-1-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="425" />
+              <mxPoint x="1620" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-1-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffe0b2;strokeColor=#ef6c00;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Искажение: значительный&lt;/b&gt;&lt;br&gt;Неверная цена или статус объекта вводит клиента в заблуждение." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-risk-3" edge="1" parent="1" source="risk-branch-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-1-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1630" y="425" />
+              <mxPoint x="1630" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-1-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffe0b2;strokeColor=#ef6c00;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Качество: значительный&lt;/b&gt;&lt;br&gt;Ошибки в описании и фото снижают доверие и мешают выбору." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-risk-4" edge="1" parent="1" source="risk-branch-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-1-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-1-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#c8e6c9;strokeColor=#2e7d32;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Обесценивание: незначительный&lt;/b&gt;&lt;br&gt;Публичные сведения быстро устаревают, но их ценность невелика." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1-risk-5" edge="1" parent="1" source="risk-branch-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-1-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="class-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#1565c0;strokeColor=#1565c0;fontColor=#ffffff;fontSize=16;fontStyle=1;" value="&lt;b&gt;Внутренние&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="250" x="450" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-center-2" edge="1" parent="1" source="center" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="class-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#eceff1;strokeColor=#90a4ae;fontColor=#263238;fontSize=12;fontStyle=1;" value="&lt;b&gt;Данные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="730" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-data" edge="1" parent="1" source="class-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="data-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-branch-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#eceff1;strokeColor=#90a4ae;fontColor=#263238;fontSize=12;fontStyle=1;" value="&lt;b&gt;Риски&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="1450" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-risks" edge="1" parent="1" source="class-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-branch-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="575" y="780" />
+              <mxPoint x="1525" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-2-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Инструкции и регламенты" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-type-1" edge="1" parent="1" source="data-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-2-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="1165" />
+              <mxPoint x="960" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-2-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Логи и конфигурации" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-type-2" edge="1" parent="1" source="data-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-2-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="1165" />
+              <mxPoint x="990" y="930" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-2-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Сетевая и техническая информация" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-type-3" edge="1" parent="1" source="data-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-2-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="1165" />
+              <mxPoint x="1020" y="1010" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-2-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Внутренняя отчетность" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-type-4" edge="1" parent="1" source="data-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-2-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="1165" />
+              <mxPoint x="980" y="1280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-2-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Исходные данные каталога" vertex="1">
+          <mxGeometry height="60" width="340" x="1060" y="1135" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-type-5" edge="1" parent="1" source="data-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-2-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-2-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffe0b2;strokeColor=#ef6c00;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Утечка: значительный&lt;/b&gt;&lt;br&gt;Раскрывает устройство систем и помогает подготовить атаку." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-risk-1" edge="1" parent="1" source="risk-branch-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-2-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1610" y="1145" />
+              <mxPoint x="1610" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-2-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffe0b2;strokeColor=#ef6c00;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Потеря: значительный&lt;/b&gt;&lt;br&gt;Приводит к потере знаний и простоям в работе команд." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-risk-2" edge="1" parent="1" source="risk-branch-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-2-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1630" y="1145" />
+              <mxPoint x="1630" y="910" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-2-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffe0b2;strokeColor=#ef6c00;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Искажение: значительный&lt;/b&gt;&lt;br&gt;Неверные конфигурации и отчеты ломают процессы." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-risk-3" edge="1" parent="1" source="risk-branch-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-2-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="1145" />
+              <mxPoint x="1640" y="1010" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-2-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffe0b2;strokeColor=#ef6c00;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Качество: значительный&lt;/b&gt;&lt;br&gt;Устаревшие инструкции и логи мешают эксплуатации." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-risk-4" edge="1" parent="1" source="risk-branch-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-2-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-2-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#c8e6c9;strokeColor=#2e7d32;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Обесценивание: незначительный&lt;/b&gt;&lt;br&gt;Данные важны для компании, но не для внешнего рынка." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2-risk-5" edge="1" parent="1" source="risk-branch-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-2-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="class-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#ef6c00;strokeColor=#ef6c00;fontColor=#ffffff;fontSize=16;fontStyle=1;" value="&lt;b&gt;Конфиденциальные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="250" x="450" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-center-3" edge="1" parent="1" source="center" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="class-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#eceff1;strokeColor=#90a4ae;fontColor=#263238;fontSize=12;fontStyle=1;" value="&lt;b&gt;Данные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="800" y="1665" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-data" edge="1" parent="1" source="class-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="data-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-branch-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#eceff1;strokeColor=#90a4ae;fontColor=#263238;fontSize=12;fontStyle=1;" value="&lt;b&gt;Риски&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="1450" y="1665" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-risks" edge="1" parent="1" source="class-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-branch-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="575" y="1460" />
+              <mxPoint x="1525" y="1460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-3-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Персональные данные клиентов и собственников" vertex="1">
+          <mxGeometry height="60" width="340" x="705" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-type-1" edge="1" parent="1" source="data-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-3-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="type-3-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="История обращений и покупок" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="1580" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-type-2" edge="1" parent="1" source="data-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-3-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="1690" />
+              <mxPoint x="960" y="1610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-3-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Бронирования и осмотры" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="1970" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-type-3" edge="1" parent="1" source="data-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-3-3">
+          <mxGeometry relative="1" x="-0.0217" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="1690" />
+              <mxPoint x="1010" y="2000" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-3-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="CRM-записи" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="1655" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-type-4" edge="1" parent="1" source="data-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="type-3-4">
+          <mxGeometry relative="1" x="-0.1316" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="1680" />
+              <mxPoint x="980" y="1685" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-3-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="DWH и BI" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="1810" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-type-5" edge="1" parent="1" source="data-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-3-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="1690" />
+              <mxPoint x="1030" y="1840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-3-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Договоры и API партнеров" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="1730" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-type-6" edge="1" parent="1" source="data-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-3-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="1690" />
+              <mxPoint x="1040" y="1760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-3-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Финансовые операции" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="1890" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-type-7" edge="1" parent="1" source="data-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-3-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="1690" />
+              <mxPoint x="1020" y="1920" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-3-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffcdd2;strokeColor=#c62828;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Утечка: критический&lt;/b&gt;&lt;br&gt;Персональные данные и коммерческая тайна: штрафы и репутационный ущерб." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-risk-1" edge="1" parent="1" source="risk-branch-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-3-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="1690" />
+              <mxPoint x="1620" y="1490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-3-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffcdd2;strokeColor=#c62828;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Потеря: критический&lt;/b&gt;&lt;br&gt;Потеря CRM и DWH останавливает продажи и обслуживание." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-risk-2" edge="1" parent="1" source="risk-branch-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-3-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="1690" />
+              <mxPoint x="1640" y="1600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-3-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffcdd2;strokeColor=#c62828;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Искажение: критический&lt;/b&gt;&lt;br&gt;Ошибки в данных клиентов и сделках ведут к неверным решениям." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="1640" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-risk-3" edge="1" parent="1" source="risk-branch-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-3-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-3-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffe0b2;strokeColor=#ef6c00;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Качество: значительный&lt;/b&gt;&lt;br&gt;Дубли и ошибки в персональных данных нарушают 152-ФЗ и работу сервисов." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="1730" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-risk-4" edge="1" parent="1" source="risk-branch-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-3-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="1690" />
+              <mxPoint x="1640" y="1790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-3-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffcdd2;strokeColor=#c62828;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Обесценивание: критический&lt;/b&gt;&lt;br&gt;Данные теряют ценность для BI, ML и новых продуктов." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="1820" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3-risk-5" edge="1" parent="1" source="risk-branch-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-3-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="1690" />
+              <mxPoint x="1620" y="1850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="class-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#c62828;strokeColor=#c62828;fontColor=#ffffff;fontSize=16;fontStyle=1;" value="&lt;b&gt;Секретные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="80" width="250" x="450" y="2350" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-center-4" edge="1" parent="1" source="center" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="class-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#eceff1;strokeColor=#90a4ae;fontColor=#263238;fontSize=12;fontStyle=1;" value="&lt;b&gt;Данные&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="750" y="2500" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-data" edge="1" parent="1" source="class-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="data-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-branch-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#eceff1;strokeColor=#90a4ae;fontColor=#263238;fontSize=12;fontStyle=1;" value="&lt;b&gt;Риски&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="1450" y="2340" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-risks" edge="1" parent="1" source="class-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-branch-4">
+          <mxGeometry relative="1" x="-0.3717" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="2390" />
+              <mxPoint x="900" y="2160" />
+              <mxPoint x="1525" y="2160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-4-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Паспортные данные" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="2200" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-type-1" edge="1" parent="1" source="data-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-4-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="2525" />
+              <mxPoint x="930" y="2230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-4-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Биометрия" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="2280" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-type-2" edge="1" parent="1" source="data-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-4-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="2525" />
+              <mxPoint x="950" y="2310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-4-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Платежные карты и банковские реквизиты" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="2360" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-type-3" edge="1" parent="1" source="data-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-4-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="2525" />
+              <mxPoint x="960" y="2390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="type-4-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Ключи и секреты" vertex="1">
+          <mxGeometry height="60" width="340" x="1045" y="2440" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-type-4" edge="1" parent="1" source="data-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-4-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="type-4-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f5f5f5;strokeColor=#b0bec5;fontColor=#263238;fontSize=12;" value="Учетные данные" vertex="1">
+          <mxGeometry height="60" width="340" x="1050" y="2520" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-type-5" edge="1" parent="1" source="data-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="type-4-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-4-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffcdd2;strokeColor=#c62828;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Утечка: критический&lt;/b&gt;&lt;br&gt;Прямой путь к мошенничеству, краже и компрометации систем." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="2160" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-risk-1" edge="1" parent="1" source="risk-branch-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-4-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="2365" />
+              <mxPoint x="1620" y="2200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-4-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffcdd2;strokeColor=#c62828;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Потеря: критический&lt;/b&gt;&lt;br&gt;Потеря ключей и платежных данных останавливает операции." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="2250" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-risk-2" edge="1" parent="1" source="risk-branch-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-4-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="2365" />
+              <mxPoint x="1640" y="2290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-4-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffcdd2;strokeColor=#c62828;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Искажение: критический&lt;/b&gt;&lt;br&gt;Подмена платежных или паспортных данных ведет к юридическим потерям." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="2340" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-risk-3" edge="1" parent="1" source="risk-branch-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-4-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="risk-4-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffe0b2;strokeColor=#ef6c00;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Качество: значительный&lt;/b&gt;&lt;br&gt;Ошибки в ключах и реквизитах ломают шифрование и платежи." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="2430" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-risk-4" edge="1" parent="1" source="risk-branch-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-4-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="2365" />
+              <mxPoint x="1640" y="2470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="risk-4-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffcdd2;strokeColor=#c62828;fontColor=#263238;fontSize=11;" value="&lt;b&gt;Обесценивание: критический&lt;/b&gt;&lt;br&gt;Компрометация обнуляет доверие к секретам и идентификаторам." vertex="1">
+          <mxGeometry height="80" width="620" x="1700" y="2520" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4-risk-5" edge="1" parent="1" source="risk-branch-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=open;endFill=1;strokeColor=#78909c;strokeWidth=1.5;" target="risk-4-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1610" y="2365" />
+              <mxPoint x="1610" y="2570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#ffffff;strokeColor=#bdbdbd;fontColor=#263238;fontSize=11;align=left;spacingLeft=10;" value="Зеленый - незначительный, оранжевый - значительный, красный - критический." vertex="1">
+          <mxGeometry height="60" width="1000" x="40" y="2730" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
