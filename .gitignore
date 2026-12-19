@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+Task4/certs/
+Task4/users.kubeconfig
+Task6/audit.log
+*drawio.bkp
