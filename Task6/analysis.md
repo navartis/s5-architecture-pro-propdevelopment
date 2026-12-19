@@ -3,7 +3,7 @@
 ## Методика
 
 - Кластер: Minikube 1.39.0, Kubernetes v1.37.0, профиль `sprint5`, CNI Calico.
-- Audit policy: `Task6/audit-policy.yaml`, уровень `RequestResponse` для pods, secrets, configmaps, serviceaccounts, roles и rolebindings и `Metadata` для всех ресурсов.
+- Audit policy: [Task6/audit-policy.yaml](audit-policy.yaml), уровень `RequestResponse` для pods, secrets, configmaps, serviceaccounts, roles и rolebindings и `Metadata` для всех ресурсов.
 - Аудит включен с `apiserver.audit-log-path=-`; лог собран из stdout apiserver, потому что `/var/log/audit.log` внутри control plane на хост не отдается.
 - Окно анализа: 2026-12-19T17:19:13Z - 2026-12-19T17:19:14Z. Скрипт симуляции запускался от `minikube-user`.
 - В Kubernetes 1.37 больше не создается служебный `default-token`. Для шага с обращением к секрету в `kube-system` был создан тестовый секрет `default-token-local`; это фикстура, а не реальный токен.
@@ -38,8 +38,8 @@
 - Кто: `minikube-user`.
 - Где: `secure-ops`, RoleBinding `escalate-binding`.
 - Событие: `create`, код ответа 201, auditID `bcd6babb-9fa5-4971-9345-7442bdd05888`.
-- К чему привело: привязка дает ServiceAccount `monitoring` права ClusterRole `cluster-admin` в namespace `secure-ops`. После создания `kubectl auth can-i get secrets -n secure-ops --as=system:serviceaccount:secure-ops:monitoring` возвращает `yes`. Это эскалация прав в пределах namespace, а не на весь кластер: `kubectl auth can-i get secrets -A` для того же SA возвращает `no`. Эти проверки выполнены отдельно после сбора audit.log и в audit-extract.json не входят.
-- Ограничение аудита: в переданной audit policy правило `RequestResponse` задано с `group: ""`, поэтому объекты RBAC (`roles`, `rolebindings`) логируются только на уровне `Metadata`. Поле `requestObject` с `roleRef` в событии отсутствует. Фактический `roleRef: ClusterRole/cluster-admin` подтвержден чтением живого RoleBinding до очистки. В `audit-extract.json` событие имеет категорию `rolebinding-create`.
+- К чему привело: привязка дает ServiceAccount `monitoring` права ClusterRole `cluster-admin` в namespace `secure-ops`. После создания `kubectl auth can-i get secrets -n secure-ops --as=system:serviceaccount:secure-ops:monitoring` возвращает `yes`. Это эскалация прав в пределах namespace, а не на весь кластер: `kubectl auth can-i get secrets -A` для того же SA возвращает `no`. Эти проверки выполнены отдельно после сбора audit.log и в [audit-extract.json](audit-extract.json) не входят.
+- Ограничение аудита: в переданной audit policy правило `RequestResponse` задано с `group: ""`, поэтому объекты RBAC (`roles`, `rolebindings`) логируются только на уровне `Metadata`. Поле `requestObject` с `roleRef` в событии отсутствует. Фактический `roleRef: ClusterRole/cluster-admin` подтвержден чтением живого RoleBinding до очистки. В [audit-extract.json](audit-extract.json) событие имеет категорию `rolebinding-create`.
 
 ### 5. Удаление audit-policy.yaml
 

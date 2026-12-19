@@ -34,4 +34,4 @@ scripts/kubectl run test-$RANDOM --rm -i --restart=Never --image=alpine -- sh -c
 
 Ожидается: разрешенные запросы возвращают HTML NGINX, запрещенные завершаются ошибкой или тайм-аутом, посторонний pod не достучится ни к одному сервису, pod из другого namespace не достучится до сервисов в `network-demo`.
 
-Политики лежат в `Task5/non-admin-api-allow.yaml`. В нем шесть объектов: default-deny, разрешение DNS и четыре направленных разрешения для пар.
+Политики лежат в [Task5/non-admin-api-allow.yaml](non-admin-api-allow.yaml). В нем шесть объектов: default-deny, разрешение DNS и четыре направленных разрешения для пар.

@@ -2,7 +2,7 @@
 
 ## Включение аудита в Minikube
 
-Audit policy лежит в `Task6/audit-policy.yaml`. Для запуска профиля `sprint5` из корня репозитория:
+Audit policy лежит в [Task6/audit-policy.yaml](audit-policy.yaml). Для запуска профиля `sprint5` из корня репозитория:
 
 ```bash
 mkdir -p .minikube/files/etc/ssl/certs
@@ -34,10 +34,10 @@ scripts/kubectl -n kube-system create secret generic default-token-local --from-
 
 ## Симуляция
 
-Скрипт из задания лежит в `Task6/simulate-incident.sh`. Он меняет текущий namespace в `KUBECONFIG` проекта (`.kube/config`), поэтому запускать его нужно из обычной оболочки с правом записи в этот файл.
+Скрипт из задания лежит в [Task6/simulate-incident.sh](simulate-incident.sh). Он меняет текущий namespace в `KUBECONFIG` проекта (`.kube/config`), поэтому запускать его нужно из обычной оболочки с правом записи в этот файл.
 
 ```bash
-bash Task6/simulate-incident.sh
+./Task6/simulate-incident.sh
 scripts/kubectl config set-context --current --namespace=default
 ```
 
@@ -58,9 +58,9 @@ python3 -m json.tool Task6/audit-extract.json > /dev/null
 
 ## Результат
 
-В `Task6/audit-extract.json` попали четыре события: попытка чтения секрета (403), создание привилегированного пода (201), exec в coredns (101, команда не выполнилась из-за отсутствия `cat`) и создание RoleBinding `escalate-binding` (201). События удаления audit-policy нет: команда `kubectl delete -f /etc/kubernetes/audit-policy.yaml` не нашла файл и не дошла до API.
+В [Task6/audit-extract.json](audit-extract.json) попали четыре события: попытка чтения секрета (403), создание привилегированного пода (201), exec в coredns (101, команда не выполнилась из-за отсутствия `cat`) и создание RoleBinding `escalate-binding` (201). События удаления audit-policy нет: команда `kubectl delete -f /etc/kubernetes/audit-policy.yaml` не нашла файл и не дошла до API.
 
-Audit policy из задания логирует RBAC-объекты только на уровне `Metadata`, потому что правило `RequestResponse` задано с `group: ""`. Поэтому `roleRef: cluster-admin` в событии RoleBinding отсутствует; это подтверждено чтением живого объекта до очистки. Подробности - в `Task6/analysis.md`.
+Audit policy из задания логирует RBAC-объекты только на уровне `Metadata`, потому что правило `RequestResponse` задано с `group: ""`. Поэтому `roleRef: cluster-admin` в событии RoleBinding отсутствует; это подтверждено чтением живого объекта до очистки. Подробности - в [Task6/analysis.md](analysis.md).
 
 ## Очистка
 
