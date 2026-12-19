@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+source "$ROOT/../scripts/minikube-env.sh"
+
 kubectl apply -f - <<'EOF'
 apiVersion: v1
 kind: Namespace

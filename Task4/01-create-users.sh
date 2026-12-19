@@ -3,6 +3,7 @@ set -euo pipefail
 umask 077
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+source "$ROOT/../scripts/minikube-env.sh"
 CERTS="$ROOT/certs"
 KUBECONFIG_OUT="$ROOT/users.kubeconfig"
 
