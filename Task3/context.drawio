@@ -30,10 +30,10 @@
         <mxCell id="ctx-edge-owner" edge="1" parent="1" source="ctx-owner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="ctx-prop" value="Управляет доступом&#xa;[мобильное приложение]">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ctx-edge-rules" edge="1" parent="1" source="ctx-prop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.3;entryX=0;entryY=0.3;" target="ctx-partner" value="Правила доступа [REST]">
+        <mxCell id="ctx-edge-rules" edge="1" parent="1" source="ctx-prop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.3;entryX=0;entryY=0.3;" target="ctx-partner" value="Правила доступа [REST/mTLS]">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ctx-edge-events" edge="1" parent="1" source="ctx-partner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.7;entryX=1;entryY=0.7;" target="ctx-prop" value="События доступа [webhook]">
+        <mxCell id="ctx-edge-events" edge="1" parent="1" source="ctx-partner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.7;entryX=1;entryY=0.7;" target="ctx-prop" value="События доступа [webhook, mTLS/HMAC]">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="ctx-edge-guest" edge="1" parent="1" source="ctx-guest" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ctx-partner" value="Пользуется домофоном&#xa;и шлагбаумом">
